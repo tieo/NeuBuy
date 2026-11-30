@@ -99,8 +99,10 @@
                 android:resource="@xml/filepaths" />
         </provider>
 
+        <!-- Shows a thread's notification (the Dealer, a hunt, a conversation) as a messenger
+             conversation; every other notification as Chrome built it. -->
         <service
-            android:name="com.google.androidbrowserhelper.trusted.DelegationService"
+            android:name=".StackingDelegationService"
             android:enabled="true"
             android:exported="true">
             <meta-data
