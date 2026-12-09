@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- NeuBuy as a Trusted Web Activity: the web app at neubuy.example.org in Chrome's engine, full
+<!-- NeuBuy as a Trusted Web Activity: the NeuBuy web app in Chrome's engine, full
      screen once the site's assetlinks.json names this package and signing key. Chrome hands the
      site's web push notifications to this app through the DelegationService. -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
@@ -49,7 +49,7 @@
                 android:value="300" />
             <meta-data
                 android:name="android.support.customtabs.trusted.FILE_PROVIDER_AUTHORITY"
-                android:value="app.neubuy.fileprovider" />
+                android:value="${applicationId}.fileprovider" />
             <meta-data
                 android:name="android.support.customtabs.trusted.DISPLAY_MODE"
                 android:value="default" />
@@ -91,7 +91,7 @@
 
         <provider
             android:name="androidx.core.content.FileProvider"
-            android:authorities="app.neubuy.fileprovider"
+            android:authorities="${applicationId}.fileprovider"
             android:exported="false"
             android:grantUriPermissions="true">
             <meta-data
